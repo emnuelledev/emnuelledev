@@ -2,7 +2,7 @@
 
 **Software Engineering · AI Implementation · Digital Strategy**
 
-I'm a Software Engineering student and multidisciplinary professional from Brazil, currently based in Spain, working at the intersection of **technology, artificial intelligence, business and digital strategy**.
+I'm a Software Engineering student and multidisciplinary professional from Brazil, working at the intersection of **technology, artificial intelligence, business and digital strategy**.
 
 My background combines software development, QA automation and digital products with a growing focus on **AI implementation for business** — exploring how emerging technologies can improve processes, support decision-making and create practical solutions for real-world problems.
 
@@ -57,6 +57,4 @@ I'm particularly interested in projects that connect technical development with 
 ## 🌎 Let's Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Emanuelle_Soares-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/emanuelle-soares-54b661382/)
-
-**Brazil → Spain · Working globally**
 
