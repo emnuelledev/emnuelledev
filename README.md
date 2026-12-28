@@ -1,58 +1,63 @@
+
 # 👋 Hi, I'm Emma!
 
-**Software Engineering · AI Implementation · Digital Strategy**
+**Software Engineering · Cybersecurity · Artificial Intelligence**
 
-I'm a Software Engineering student and multidisciplinary professional from Brazil, working at the intersection of **technology, artificial intelligence, business and digital strategy**.
+I'm a Software Engineering graduate from Brazil with hands-on experience in software development, QA automation, REST APIs and process automation.
 
-My background combines software development, QA automation and digital products with a growing focus on **AI implementation for business** — exploring how emerging technologies can improve processes, support decision-making and create practical solutions for real-world problems.
+My interests lie at the intersection of **software engineering, cybersecurity and artificial intelligence**, with a particular focus on understanding how systems work, identifying security risks and building secure, reliable and intelligent solutions.
 
-I'm also the founder of **Aura Digital**, an independent digital studio where I bring together technology, strategy, design and AI to build digital experiences, products and solutions for businesses.
-
-## ✦ What I'm focused on
-
-- AI implementation & business applications
-- Digital products and product strategy
-- Business process optimization
-- Software engineering & automation
-- AI-assisted workflows
-- Digital transformation for small businesses
-- Building and experimenting with new digital ventures
+I'm currently expanding my knowledge of cybersecurity through independent research, technical training and hands-on experimentation.
 
 ## 🔧 Tech Stack
 
-### Development & Automation
+### Programming Languages
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+
+### Development & Testing
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-252525?style=flat-square)
 
-### Tools & Environment
+### Infrastructure & Environment
 
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 
-## ✦ Building Aura Digital
+## ✦ Currently Exploring
 
-**Aura Digital** is my independent digital studio focused on the intersection of **technology, strategy, design and artificial intelligence**.
+- Offensive and defensive security fundamentals
+- Vulnerability assessment and threat modeling
+- Malware behavior and executable analysis
+- Network protocols and operating system internals
+- Threat detection and security automation
+- Security risks in AI and LLM applications
 
-I use it as a space to transform ideas into practical digital solutions — from websites and digital experiences to AI-assisted workflows, business solutions and experimental products.
+## 🚀 Projects & Research
 
-> *Where technology meets strategy, creativity and purpose.*
-
-## 🚀 Projects & Experiments
-
-My GitHub is also my playground for building, testing and learning.
+My GitHub is a space for technical experimentation, independent research and continuous learning.
 
 You'll find projects involving:
 
-**AI & Business** · **Automation** · **Web Development** · **QA** · **Digital Products** · **Software Engineering**
+**Software Engineering** · **Cybersecurity** · **Artificial Intelligence** · **Automation** · **Software Testing** · **Security Research**
 
-I'm particularly interested in projects that connect technical development with actual business problems rather than technology for technology's sake.
+I'm particularly interested in understanding systems beyond their intended functionality, exploring how they can fail, how vulnerabilities emerge and how security can be integrated throughout the software development lifecycle.
+
+Security-related experiments are intended for educational purposes and conducted within controlled, authorized environments.
+
+## 🎓 Education
+
+**Bachelor's Degree in Software Engineering** — FIAP, Brazil
 
 ## 🌎 Let's Connect
 
